@@ -1,0 +1,15 @@
+[package]
+name = "video-sub-converter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+silero-vad-rust = "6.2.1"
+ort = "=2.0.0-rc.10"
+ndarray = "=0.15.6"
+anyhow = "1.0.102"
+rayon = "1.12.0"
+whisper-rs = {
+    version = "0.16.0",
+    features = ["cuda"],
+}

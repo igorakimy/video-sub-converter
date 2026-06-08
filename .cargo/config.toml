@@ -1,0 +1,16 @@
+[build]
+rust-wrapper = "sccache"
+jobs = 20
+
+[target.x86_64-unknown-linux-gnu]
+linker = "clang"
+
+rustflags = [
+    "-C",
+    "link-arg=-fuse-ld=mold",
+]
+
+[profile.dev]
+incremental = true
+codegen-units = 256
+debug = 0
